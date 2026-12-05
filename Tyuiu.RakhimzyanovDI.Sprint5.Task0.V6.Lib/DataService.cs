@@ -10,7 +10,7 @@ namespace Tyuiu.RakhimzyanovDI.Sprint5.Task0.V6.Lib
     {
         public string SaveToFileTextData(int x)
         {
-            string path = $@"{Directory.GetCurrentDirectory()}\OutPutFileTask0.txt";
+            string path = $@"{Directory.GetCurrentDirectory()}OutPutFileTask0.txt";
             double y = (double)x / Math.Sqrt((Math.Pow((double)x, 2)) + (double)x);
             y = Math.Round(y, 3);
             File.WriteAllText(path, Convert.ToString(y));
