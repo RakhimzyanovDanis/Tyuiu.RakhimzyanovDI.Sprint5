@@ -10,7 +10,7 @@ namespace Tyuiu.RakhimzyanovDI.Sprint5.Task0.V6.Test
         [TestMethod]
         public void CheckedExistsFile()
         {
-            string path = @"C:\Users\User\source\repos\Tyuiu.RakhimzyanovDI.Sprint5\Tyuiu.RakhimzyanovDI.Sprint5.Task0.V6\bin\Debug\net8.0\OutPutFileTask0.txt";
+            string path = @"C:\Users\User\AppData\Local\Temp\OutputFileTask0.txt";
 
             FileInfo fileInfo = new FileInfo(path);
             bool fileExists = fileInfo.Exists;
